@@ -4,3 +4,4 @@ This wiki gathers documentation as the community tries things and learns what wo
 
 # Guides
 
+[Data Model](https://github.com/samvera-labs/allinson_flex/wiki/Data-Model)
